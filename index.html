@@ -3,23 +3,369 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Роман Кислов · sambaadm</title>
-  <meta name="description" content="Открытый проект Романа Кислова для управления доменом Samba Active Directory через веб-интерфейс.">
+  <title>Открытые проекты Романа Кислова — инфраструктура, сети и безопасность</title>
+  <meta name="description" content="16 проектов с открытым исходным кодом. Управление Samba AD, защита веб-приложений, сетевые службы, почта, резервное копирование и хранение данных.">
   <link rel="canonical" href="https://rkislov.github.io/">
-  <style>
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 1.15rem/1.6 system-ui, sans-serif; background: #f3f8f6; color: #173337 }
-    main { max-width: 32rem; margin: 2rem }
-    h1 { margin: .4em 0; font-size: clamp(2.5rem,10vw,5rem); letter-spacing: -.055em; line-height: 1 }
-    a { display: inline-block; margin-top: .75rem; background: #065e55; color: white; padding: .7rem 1.2rem; border-radius: .55rem; text-decoration: none }
-    a:hover, a:focus-visible { text-decoration: underline }
-  </style>
+  <meta property="og:url" content="https://rkislov.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Открытые проекты Романа Кислова">
+  <meta property="og:description" content="Инструменты для инфраструктуры, сетей, безопасности и работы с данными.">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/catalog.css">
+  <script>try { if (localStorage.getItem('rk:theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
+  <script defer src="/catalog.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Открытые проекты Романа Кислова",
+  "url": "https://rkislov.github.io/",
+  "inLanguage": "ru",
+  "author": {
+    "@type": "Person",
+    "name": "Роман Кислов",
+    "sameAs": "https://github.com/rkislov"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 16,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "sambaadm",
+        "url": "https://github.com/rkislov/sambaadm"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "FESS",
+        "url": "https://github.com/rkislov/fess"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "GFW",
+        "url": "https://github.com/rkislov/gfw"
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "Тайга",
+        "url": "https://github.com/rkislov/tayga-mail-server"
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "Связка",
+        "url": "https://github.com/rkislov/AirDropOnLinux"
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "aiagent",
+        "url": "https://github.com/rkislov/aiagent"
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "Маяк",
+        "url": "https://github.com/rkislov/mayak"
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "GoPrint",
+        "url": "https://github.com/rkislov/goPrint"
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "PKI-GOST",
+        "url": "https://github.com/rkislov/PKI-GOST"
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "Border",
+        "url": "https://github.com/rkislov/border"
+      },
+      {
+        "@type": "ListItem",
+        "position": 11,
+        "name": "GDNS",
+        "url": "https://github.com/rkislov/gdns"
+      },
+      {
+        "@type": "ListItem",
+        "position": 12,
+        "name": "GDHCP",
+        "url": "https://github.com/rkislov/gdhcp"
+      },
+      {
+        "@type": "ListItem",
+        "position": 13,
+        "name": "Cerber",
+        "url": "https://github.com/rkislov/cerber"
+      },
+      {
+        "@type": "ListItem",
+        "position": 14,
+        "name": "GData",
+        "url": "https://github.com/rkislov/gdata"
+      },
+      {
+        "@type": "ListItem",
+        "position": 15,
+        "name": "Кладовка",
+        "url": "https://github.com/rkislov/kladovka"
+      },
+      {
+        "@type": "ListItem",
+        "position": 16,
+        "name": "MailEdge",
+        "url": "https://github.com/rkislov/mailedge"
+      }
+    ]
+  }
+}
+  </script>
 </head>
 <body>
-  <main>
-    Роман Кислов · Открытые проекты
-    <h1>sambaadm</h1>
-    <p>Веб-интерфейс для управления Samba Active Directory. Управляйте учётными записями, проверяйте репликацию и следите за состоянием контроллеров домена.</p>
-    <a href="/sambaadm/">Перейти на сайт проекта →</a>
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="git" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .7a11.5 11.5 0 0 0-3.63 22.41c.58.11.79-.25.79-.56v-2.14c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.71 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.12-3.06 0 0 .97-.31 3.17 1.18a11.1 11.1 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.6.24 2.77.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.44-2.7 5.42-5.27 5.71.42.36.79 1.06.79 2.15v3.14c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .7Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  </svg>
+  <header id="top">
+    <div class="wrap bar">
+      <a class="brand" href="/"><img src="/mark.svg" alt="" width="34" height="34">Роман Кислов</a>
+      <a class="profile" href="https://github.com/rkislov" aria-label="Роман Кислов на GitHub"><svg><use href="#git"/></svg><span>GitHub</span><svg class="arrow"><use href="#arrow"/></svg></a>
+      <button id="theme" hidden aria-label="Тёмная тема" aria-pressed="false">
+        <svg class="moon" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Открытые проекты<span>.</span></h1>
+        <p>Инструменты для управления инфраструктурой,<br> защиты сетей и работы с данными.</p>
+      </div>
+      <img src="/network.svg" width="540" height="240" alt="">
+    </div>
+    <div class="tools" hidden>
+      <div role="group" aria-label="Категории проектов" class="filters">
+          <button type="button" data-filter="all" aria-pressed="true">Все <span>16</span></button>
+          <button type="button" data-filter="infra" aria-pressed="false">Инфраструктура</button>
+          <button type="button" data-filter="security" aria-pressed="false">Безопасность</button>
+          <button type="button" data-filter="network" aria-pressed="false">Сети</button>
+          <button type="button" data-filter="apps" aria-pressed="false">Приложения</button>
+          <button type="button" data-filter="data" aria-pressed="false">Данные</button>
+      </div>
+      <label class="search">
+        <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg>
+        <input type="search" aria-label="Поиск по проектам" placeholder="Поиск по проектам" autocomplete="off" aria-keyshortcuts="/">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+    </div>
+    <div role="status" class="sr"></div>
+    <section class="grid" aria-label="Проекты">
+      <article data-kind="infra" data-keywords="sambaadm Инфраструктура sambaadmin домен ldap групповые политики">
+        <div class="card-top">
+          <div class="icon blue"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1.25"/><rect x="2" y="16" width="6" height="6" rx="1.25"/><rect x="16" y="16" width="6" height="6" rx="1.25"/><path d="M12 8v4M5 16v-4h14v4"/></svg></div>
+          <h2><a href="https://rkislov.github.io/sambaadm/">sambaadm</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Управление доменом Samba AD, пользователями, групповыми политиками и репликацией.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/sambaadm" aria-label="Репозиторий sambaadm на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+          <a class="site" href="https://rkislov.github.io/sambaadm/" aria-label="Сайт проекта sambaadm">Сайт проекта <svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article data-kind="security" data-keywords="fess Безопасность frontend security server http/3 waf защита">
+        <div class="card-top">
+          <div class="icon teal"><svg viewBox="0 0 24 24"><path d="M12 2 3.8 5.3v6.2C3.8 16.4 7 20 12 22c5-2 8.2-5.6 8.2-10.5V5.3Z"/><path d="m8.3 11.7 2.5 2.6 5-5.2"/></svg></div>
+          <h2><a href="https://rkislov.github.io/fess/">FESS</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Защита веб-приложений (WAF) и обратный прокси для Linux с поддержкой HTTP/3 и XDP.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/fess" aria-label="Репозиторий FESS на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+          <a class="site" href="https://rkislov.github.io/fess/" aria-label="Сайт проекта FESS">Сайт проекта <svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article data-kind="security" data-keywords="gfw Безопасность сети firewall ngfw nftables ubuntu alt">
+        <div class="card-top">
+          <div class="icon violet"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9.3h20M2 14.7h20M8 4v5m8-5v5M12 9.3v5.4M8 15v5m8-5v5"/></svg></div>
+          <h2><a href="https://rkislov.github.io/gfw/">GFW</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Межсетевой экран для Linux. Настройка правил nftables, NAT и VPN из браузера.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/gfw" aria-label="Репозиторий GFW на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+          <a class="site" href="https://rkislov.github.io/gfw/" aria-label="Сайт проекта GFW">Сайт проекта <svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article data-kind="apps" data-keywords="tayga-mail-server Приложения tayga mail server почтовый сервер sip">
+        <div class="card-top">
+          <div class="icon pine"><svg viewBox="0 0 24 24"><rect x="2" y="4.3" width="20" height="15.4" rx="2.5"/><path d="m3 6 8 6q1 .7 2 0l8-6"/></svg></div>
+          <h2><a href="https://rkislov.github.io/tayga-mail-server/">Тайга</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Корпоративная почта, календари, чаты, телефония и видеовстречи на своём сервере.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/tayga-mail-server" aria-label="Репозиторий Тайга на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+          <a class="site" href="https://rkislov.github.io/tayga-mail-server/" aria-label="Сайт проекта Тайга">Сайт проекта <svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article data-kind="apps" data-keywords="AirDropOnLinux Приложения airdrop on linux quick share android bluetooth">
+        <div class="card-top">
+          <div class="icon sky"><svg viewBox="0 0 24 24"><path d="M5 18a9 9 0 1 1 14 0M8.2 15a5 5 0 1 1 7.6 0"/><path d="m12 13 5 8H7Z" fill="currentColor"/></svg></div>
+          <h2><a href="https://rkislov.github.io/AirDropOnLinux/">Связка</a></h2>
+          <span class="lang python">Python</span>
+        </div>
+        <p>Передача файлов, общий буфер обмена и раздача интернета между Android и Linux.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/AirDropOnLinux" aria-label="Репозиторий Связка на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+          <a class="site" href="https://rkislov.github.io/AirDropOnLinux/" aria-label="Сайт проекта Связка">Сайт проекта <svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article data-kind="apps" data-keywords="aiagent Приложения ai agent ии ner защита персональных данных">
+        <div class="card-top">
+          <div class="icon indigo"><svg viewBox="0 0 24 24"><path d="M10 3c0 6 2 9 8 9-6 0-8 3-8 9 0-6-2-9-8-9 6 0 8-3 8-9Zm9-1v6m-3-3h6m-3 12v4m-2-2h4"/></svg></div>
+          <h2><a href="https://rkislov.github.io/aiagent/">aiagent</a></h2>
+          <span class="lang python">Python</span>
+        </div>
+        <p>Работа с ИИ на своём сервере. Обезличивание документов и проверка ответов моделей.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/aiagent" aria-label="Репозиторий aiagent на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+          <a class="site" href="https://rkislov.github.io/aiagent/" aria-label="Сайт проекта aiagent">Сайт проекта <svg><use href="#arrow"/></svg></a>
+        </div>
+      </article>
+      <article data-kind="security" data-keywords="mayak Безопасность pam ssh rdp spice">
+        <div class="card-top">
+          <div class="icon orange"><svg viewBox="0 0 24 24"><path d="m9 12-2 9h10l-2-9M8 12h8V7H8Zm-1-5 5-5 5 5M3 9h2m14 0h2M8 17l7-3"/></svg></div>
+          <h2><a href="https://github.com/rkislov/mayak">Маяк</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Шлюз для управления привилегированным доступом к серверам и удалённым рабочим столам.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/mayak" aria-label="Репозиторий Маяк на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="infra" data-keywords="goPrint Инфраструктура sso ipp samba мфу linux">
+        <div class="card-top">
+          <div class="icon blue"><svg viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 18H4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2M6 14h12v7H6Z"/><path d="M17 11h1"/></svg></div>
+          <h2><a href="https://github.com/rkislov/goPrint">GoPrint</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Сервер печати и сканирования для Linux с доменным входом и выдачей документов по QR-коду.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/goPrint" aria-label="Репозиторий GoPrint на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="security" data-keywords="PKI-GOST Безопасность цус-гост pki gost удостоверяющий центр">
+        <div class="card-top">
+          <div class="icon teal"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m7 10 2 2 4-4M7 16l-1 6 4-2 4 2-1-6m3-2 5 5"/></svg></div>
+          <h2><a href="https://github.com/rkislov/PKI-GOST">PKI-GOST</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Настольный центр управления сертификатами для инфраструктуры ГОСТ и TLS.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/PKI-GOST" aria-label="Репозиторий PKI-GOST на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="network" data-keywords="border Сети wifi wi-fi vlan radius vpn">
+        <div class="card-top">
+          <div class="icon indigo"><svg viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0M5 12a11 11 0 0 1 14 0M8 16a6.3 6.3 0 0 1 8 0"/><circle cx="12" cy="20" r="1" fill="currentColor"/></svg></div>
+          <h2><a href="https://github.com/rkislov/border">Border</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>RADIUS-сервер для корпоративного Wi-Fi, гостевых сетей и VPN. Политики доступа и учёт сессий.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/border" aria-label="Репозиторий Border на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="network" data-keywords="gdns Сети doh dot split dns доменные имена">
+        <div class="card-top">
+          <div class="icon sky"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 9h18M3 15h18"/></svg></div>
+          <h2><a href="https://github.com/rkislov/gdns">GDNS</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>DNS-резолвер с раздельными зонами, списками блокировки и поддержкой DNS поверх HTTPS и TLS.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/gdns" aria-label="Репозиторий GDNS на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="network" data-keywords="gdhcp Сети dhcp ipv4 ipv6 dns vlan relay">
+        <div class="card-top">
+          <div class="icon pine"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 11v2m4-2v2m4-2v2m4-2v2"/></svg></div>
+          <h2><a href="https://github.com/rkislov/gdhcp">GDHCP</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Сервер DHCPv4 и DHCPv6 с веб-панелью, поддержкой VLAN и обновлением DNS в Samba AD.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/gdhcp" aria-label="Репозиторий GDHCP на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="security" data-keywords="cerber Безопасность цербер мониторинг siem dlp">
+        <div class="card-top">
+          <div class="icon orange"><svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg></div>
+          <h2><a href="https://github.com/rkislov/cerber">Cerber</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Платформа для сбора событий безопасности, анализа инцидентов и управления уязвимостями.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/cerber" aria-label="Репозиторий Cerber на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="data" data-keywords="gdata Данные срк backup бэкап">
+        <div class="card-top">
+          <div class="icon violet"><svg viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.4 7.2M3 5v6h6m3-4v5l3 2"/></svg></div>
+          <h2><a href="https://github.com/rkislov/gdata">GData</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Распределённая система резервного копирования с веб-панелью управления.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/gdata" aria-label="Репозиторий GData на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="data" data-keywords="kladovka Данные s3 object storage tls">
+        <div class="card-top">
+          <div class="icon blue"><svg viewBox="0 0 24 24"><path d="M3 7l9-5 9 5v10l-9 5-9-5V7Zm0 0 9 5 9-5m-9 5v10M7.5 4.5l9 5"/></svg></div>
+          <h2><a href="https://github.com/rkislov/kladovka">Кладовка</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>S3-совместимое объектное хранилище с поддержкой кластеров и TLS в одном исполняемом файле.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/kladovka" aria-label="Репозиторий Кладовка на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+      <article data-kind="infra" data-keywords="mailedge Инфраструктура mail edge mgw smtp mta почта">
+        <div class="card-top">
+          <div class="icon teal"><svg viewBox="0 0 24 24"><path d="m2 11 20-9-8 20-3-8-9-3Zm9 3L22 2"/></svg></div>
+          <h2><a href="https://github.com/rkislov/mailedge">MailEdge</a></h2>
+          <span class="lang go">Go</span>
+        </div>
+        <p>Почтовый шлюз на Go для приёма и пересылки электронной почты между серверами.</p>
+        <div class="links">
+          <a href="https://github.com/rkislov/mailedge" aria-label="Репозиторий MailEdge на GitHub"><svg><use href="#git"/></svg>Репозиторий</a>
+        </div>
+      </article>
+    </section>
+    <div id="empty" hidden>
+      <h2>Проектов не найдено</h2>
+      <p>Измените запрос или выберите другую категорию.</p>
+      <button type="button">Сбросить фильтры</button>
+    </div>
   </main>
+  <footer class="wrap">
+    <span>© Роман Кислов</span>
+    <a href="#top">Наверх <svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 540 240" fill="none">
+  <defs>
+    <pattern id="grid" width="56" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 0 56 28M0 28 56 0" stroke="#7199ed" stroke-opacity=".33" stroke-width=".75"/>
+      <circle cx="28" cy="14" r="1.25" fill="#5688ed"/>
+    </pattern>
+    <radialGradient id="fade"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="oval"><ellipse cx="273" cy="127" rx="270" ry="116" fill="url(#fade)"/></mask>
+    <linearGradient id="face" x2="0.8" y2="1">
+      <stop stop-color="#fff"/><stop offset=".55" stop-color="#edf4ff"/><stop offset="1" stop-color="#a8c8ff"/>
+    </linearGradient>
+    <linearGradient id="front"><stop stop-color="#d4e5ff"/><stop offset="1" stop-color="#f6f9ff"/></linearGradient>
+    <linearGradient id="side"><stop stop-color="#a5c5ff"/><stop offset="1" stop-color="#76a4ff"/></linearGradient>
+    <linearGradient id="blue" x2="0.2" y2="1"><stop stop-color="#629cff"/><stop offset=".96" stop-color="#1650ed"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#1643ce"/><stop offset="1" stop-color="#3877fc"/></linearGradient>
+    <filter id="blur" x="-60%" y="-80%" width="220%" height="260%"><feGaussianBlur stdDeviation="7"/></filter>
+    <g id="server" stroke="#457af1" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M-78 0v19q0 3 4 5L-6 58q6 3 12 0l68-34q4-2 4-5V0" fill="url(#front)"/>
+      <path d="M0 40v19.5q3 0 6-1.5l68-34q4-2 4-5V0" fill="url(#side)"/>
+      <path d="M-74-4-6-38q6-3 12 0L74-4q8 4 0 8L6 38q-6 3-12 0L-74 4q-8-4 0-8Z" fill="url(#face)"/>
+      <g transform="matrix(1 .5 0 1 -68 14)" fill="#2763eb" stroke="none">
+        <circle r="2.7"/><circle cx="9" r="2.7"/><rect x="22" y="-2" width="33" height="4" rx="2" fill="#81aaff"/>
+      </g>
+      <path d="M0 0v8m5-8v8m5-8v8m5-8v8m5-8v8m5-8v8m5-8v8" transform="matrix(1 -.5 0 1 32 30)" stroke-width="2" stroke-linecap="round"/>
+    </g>
+    <g id="node" stroke="#336ff1" stroke-width="1.15" stroke-linejoin="round">
+      <ellipse cx="0" cy="7" rx="25" ry="7" fill="#3780ff" opacity=".23" filter="url(#blur)" stroke="none"/>
+      <path d="M-24-9 0-21 24-9 0 3Z" fill="url(#face)"/>
+      <path d="M-24-9 0 3V13L-24 1Z" fill="#e1eeff"/>
+      <path d="M24-9 0 3V13L24 1Z" fill="url(#side)"/>
+      <circle cx="-17" cy="-1" r="1.3" fill="#2865ff"/>
+      <path d="M-10-9 0-14 10-9 0-4Z" fill="#4689fc"/>
+    </g>
+    <g id="port" stroke="#407ffa" stroke-width="1.4" fill="white"><ellipse rx="6" ry="3.3"/><ellipse rx="1.6" ry=".7" fill="#3676ff"/></g>
+  </defs>
+  <g mask="url(#oval)"><path fill="url(#grid)" d="M0 0h540v240H0z"/></g>
+  <g stroke="#709df7" stroke-width="1.4" stroke-linejoin="round">
+    <path d="m50 138 77-38 36 18 42-21m-91-58 88 44m-27 79-49 25-64-32m304-33 60 30 55-28m-158-12 98-49 76 38m-182 72 67 34 60-30"/>
+    <path d="m103 152 58-29 90 45-90 45m51-149 63-31 80 40 77-38m-101 121 54 27 91-46M95 76l71-35m-75 63-49-25" stroke-dasharray="4 5" opacity=".8"/>
+  </g>
+  <g stroke="#2361ed" stroke-width="2" stroke-linejoin="round">
+    <path d="m119 145 56 28 60-30M128 79l88 44m94-10 75-38 36 18m-98 45 64 32 50-25"/>
+  </g>
+  <use xlink:href="#port" x="50" y="138"/><use xlink:href="#port" x="126" y="187"/>
+  <use xlink:href="#port" x="481" y="124"/><use xlink:href="#port" x="382" y="207"/>
+  <use xlink:href="#port" x="202" y="83"/><use xlink:href="#port" x="175" y="173"/>
+  <use xlink:href="#port" x="385" y="75"/><use xlink:href="#port" x="437" y="145"/>
+  <use xlink:href="#node" x="128" y="73"/><use xlink:href="#node" x="119" y="138"/>
+  <use xlink:href="#node" x="421" y="86"/><use xlink:href="#node" x="387" y="163"/>
+  <g transform="translate(271 133)">
+    <path d="M-98 16 0 65 98 16 0-33Z" fill="#477fff" opacity=".35" filter="url(#blur)"/>
+    <path d="M-101 14 0 64 101 14 0-36Z" fill="#7badff" fill-opacity=".12" stroke="#88aeff"/>
+    <use xlink:href="#server"/>
+    <use xlink:href="#server" y="-33"/>
+    <g transform="translate(0 -66)" stroke="#154de4" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M-78 0v19q0 3 4 5L-6 58q6 3 12 0l68-34q4-2 4-5V0" fill="#3977f9"/>
+      <path d="M0 40v19.5q3 0 6-1.5l68-34q4-2 4-5V0" fill="url(#edge)"/>
+      <path d="M-74-4-6-38q6-3 12 0L74-4q8 4 0 8L6 38q-6 3-12 0L-74 4q-8-4 0-8Z" fill="url(#blue)"/>
+      <path d="M-76 2-6 37q6 3 12 0L76 2" stroke="#a9d8ff"/>
+      <g transform="matrix(1 .5 0 1 -68 14)" fill="#fff" stroke="none">
+        <circle r="2.7"/><circle cx="9" r="2.7"/><rect x="22" y="-2" width="33" height="4" rx="2" fill="#87baff"/>
+      </g>
+      <path d="M0 0v8m5-8v8m5-8v8m5-8v8m5-8v8m5-8v8m5-8v8" transform="matrix(1 -.5 0 1 32 30)" stroke="#103baf" stroke-width="2" stroke-linecap="round"/>
+      <g stroke="white" stroke-width="5.5" stroke-linecap="round" fill="none">
+        <path d="m-20-6-16 6 16 6m40-12 16 6-16 6M8-11-8 11"/>
+      </g>
+    </g>
+  </g>
+</svg>
