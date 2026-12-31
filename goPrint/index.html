@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoPrint — сервер печати и сканирования для Linux с Follow Me</title>
+  <meta name="description" content="Печать по QR-коду и PIN на свободном МФУ, сканы на телефон и почту, вход через AD и Samba AD. Скачайте GoPrint для Linux и приложение для Android.">
+  <link rel="canonical" href="https://rkislov.github.io/goPrint/">
+  <meta property="og:url" content="https://rkislov.github.io/goPrint/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="GoPrint — сервер печати и сканирования для Linux">
+  <meta property="og:description" content="Отправьте документ с компьютера и заберите у свободного МФУ по QR-коду. Получайте сканы на телефон или почту.">
+  <meta property="og:image" content="https://rkislov.github.io/goPrint/overview-print.png">
+  <meta property="og:image:alt" content="Выбор принтера и отправка документа в GoPrint">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="printer.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GoPrint",
+    "url": "https://rkislov.github.io/goPrint/",
+    "description": "Сервер печати и сканирования для Linux с личными очередями Follow Me и выдачей документов по QR-коду.",
+    "operatingSystem": "Linux",
+    "applicationCategory": "BusinessApplication",
+    "author": {"@type": "Person", "name": "Роман Кислов", "url": "https://github.com/rkislov"},
+    "license": "https://github.com/rkislov/goPrint/blob/main/LICENSE",
+    "downloadUrl": "https://github.com/rkislov/goPrint/releases",
+    "screenshot": "https://rkislov.github.io/goPrint/overview-print.png",
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "RUB"}
+  }
+  </script>
+</head>
+<body>
+<header>
+  <nav aria-label="Навигация">
+    <a class="brand" href="./"><img src="printer.svg" width="36" height="36" alt="">GoPrint</a>
+    <a href="#features">Возможности</a>
+    <a href="#android">Android</a>
+    <a href="#install">Установка</a>
+    <a class="git" href="https://github.com/rkislov/goPrint">GitHub ↗</a>
+  </nav>
+</header>
+<main>
+  <section class="intro">
+    <div>
+      <span class="label">GoPrint для Linux</span>
+      <h1>Сервер печати и&nbsp;сканирования для офиса</h1>
+      <p>Отправьте документ с компьютера. Подойдите к свободному МФУ, отсканируйте QR-код и введите личный PIN. С режимом Follow Me печать начнётся, когда вы уже у принтера.</p>
+      <div class="actions">
+        <a class="button" href="https://github.com/rkislov/goPrint/releases">Скачать GoPrint ↓</a>
+        <a href="#install">Как установить</a>
+      </div>
+    </div>
+    <div class="preview">
+      <a href="overview-print.png" aria-label="Открыть веб-интерфейс GoPrint в полном размере"><img class="desktop" src="overview-print.png" width="1440" height="940" alt="Веб-интерфейс GoPrint с выбором принтера и параметров печати"></a>
+      <img class="phone" src="android-qr.png" width="1080" height="2340" alt="Выпуск заданий по QR-коду на Android">
+    </div>
+  </section>
+  <section id="features">
+    <span class="label">Follow Me</span>
+    <h2>Одна очередь для разных принтеров</h2>
+    <div class="steps">
+      <div><h3>Отправьте файл</h3><p>Загрузите документ через браузер или отправьте его из приложения на компьютере. GoPrint запомнит ваш выбор бумаги, цвета и двусторонней печати.</p></div>
+      <div><h3>Выберите МФУ на месте</h3><p>Если принтер занят, идите к другому доступному устройству. Повторно отправлять файлы не придётся. QR-код на корпусе откроет страницу этого МФУ.</p></div>
+      <div><h3>Заберите распечатки</h3><p>Подтвердите печать личным кодом. Принтер выдаст ваши совместимые документы. Остальные останутся в очереди до выбора подходящего устройства.</p></div>
+    </div>
+  </section>
+  <section id="android" class="split">
+    <div class="screens">
+      <img loading="lazy" src="android-queue.png" width="1080" height="2340" alt="Личная очередь печати в приложении GoPrint">
+      <img loading="lazy" src="android-scans.png" width="1080" height="2340" alt="Входящие сканы на Android">
+    </div>
+    <div>
+      <span class="label">Android 8.0 и новее</span>
+      <h2>Скан с МФУ сразу на телефон</h2>
+      <p>Положите оригинал в сканер и откройте страницу МФУ по QR-коду. На устройствах с eSCL/AirScan сканирование можно запустить с телефона. Сохраните файл из личной очереди или отправьте на почту.</p>
+      <p>В приложении GoPrint можно также отправлять файлы на печать и следить за заданиями. Для подключения нужен HTTPS-адрес сервера и доступ к сети организации напрямую или через VPN.</p>
+      <div class="actions"><a class="button" href="https://github.com/rkislov/goPrint/releases/download/v0.2.0-beta.8/GoPrint-Android-0.1.0.apk">Скачать APK ↓</a><a href="https://github.com/rkislov/goPrint/blob/main/docs/USER.md#goprint-для-android">Инструкция</a></div>
+    </div>
+  </section>
+  <section>
+    <span class="label">Администратору</span>
+    <h2>Управление парком МФУ из браузера</h2>
+    <div class="grid">
+      <div><h3>Доменный вход</h3><p>Подключите Active Directory или Samba AD, настройте единый вход через Kerberos и назначьте принтеры группам или отдельным сотрудникам.</p></div>
+      <div><h3>Подключение устройств</h3><p>Для печати доступны IPP/IPPS, Socket/JetDirect и SMB3. Если МФУ само отправляет сканы, сервер примет их по WebDAV, FTP или FTPS.</p></div>
+      <div><h3>Мониторинг расходников</h3><p>GoPrint опрашивает устройства по SNMP и IPP. Настройте уведомления, чтобы узнать о низком уровне тонера до остановки печати.</p></div>
+      <div><h3>Проверка документов</h3><p>Подключите ClamAV или ICAP, добавьте водяные знаки на PDF и передавайте события в корпоративную систему SIEM.</p></div>
+    </div>
+  </section>
+  <section id="install" class="split">
+    <div>
+      <span class="label">Открытый код · Apache 2.0</span>
+      <h2>Установка GoPrint на Linux</h2>
+      <p>Выберите RPM для ALT Linux 10 и 11, РЕД ОС 8 или CentOS Stream 9. Для Ubuntu 24.04 LTS и Astra Linux SE 1.8 доступны DEB-пакеты.</p>
+      <div class="actions"><a class="button" href="https://github.com/rkislov/goPrint/releases">Выбрать пакет ↗</a><a href="https://github.com/rkislov/goPrint/blob/main/docs/LINUX-PACKAGES.md">Инструкция по установке</a></div>
+    </div>
+    <div>
+      <h3>После установки пакета</h3>
+      <pre><code>sudo goprint-setup
+sudo systemctl enable --now goprint
+systemctl status goprint</code></pre>
+      <p>Откройте на сервере <code>http://127.0.0.1:8631</code>. Для доступа по сети настройте HTTPS по <a href="https://github.com/rkislov/goPrint/blob/main/docs/ADMINISTRATOR.md">руководству администратора</a>.</p>
+    </div>
+  </section>
+</main>
+<footer><a href="/">← Все проекты Романа Кислова</a><a href="https://github.com/rkislov/goPrint/blob/main/docs/USER.md">Руководство пользователя</a></footer>
+</body>
+</html>
