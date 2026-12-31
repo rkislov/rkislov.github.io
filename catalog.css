@@ -131,3 +131,29 @@ footer {justify-content:space-between; margin-top:56px; padding:20px 0; border-t
 @media (prefers-reduced-motion:reduce) {
   * {transition:none!important}
 }
+
+#statistics {text-decoration:underline; text-underline-offset:3px; min-height:42px}
+#statistics:hover,#consent a {color:var(--accent)}
+#consent {
+  position:fixed; z-index:5; left:50%; transform:translateX(-50%); bottom:16px;
+  width:min(940px,94%); max-height:50vh; overflow:auto;
+  display:flex; align-items:center; gap:20px; padding:16px 20px;
+  border:1px solid var(--line); background:var(--surface); color:var(--copy);
+  font-size:14px; border-radius:16px; box-shadow:0 6px 40px #122c6126;
+}
+#consent a {text-decoration:underline}
+#consent div {display:flex; gap:8px}
+#consent button {padding:10px 15px; border-radius:10px; font-weight:600; border:1px solid var(--line)}
+#consent button:hover {border-color:var(--accent)}
+#consent button[value=yes] {background:var(--active); color:white; border-color:var(--active)}
+#consent :focus-visible {outline-offset:1px}
+body:has(#consent:not([hidden])) {padding-bottom:min(240px,55vh)}
+@media(max-width:780px) {
+  #consent {display:block; padding:14px; bottom:10px}
+  #consent div {margin-top:12px}
+  #consent button {flex:1; padding-inline:6px}
+}
+@media(max-width:550px) {
+  footer {flex-wrap:wrap}
+  #statistics {order:1; width:100%; text-align:left}
+}

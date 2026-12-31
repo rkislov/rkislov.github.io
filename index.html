@@ -12,9 +12,10 @@
   <meta property="og:title" content="Открытые проекты Романа Кислова">
   <meta property="og:description" content="Инструменты для инфраструктуры, сетей, безопасности и работы с данными.">
   <link rel="icon" href="/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/catalog.css">
+  <link rel="stylesheet" href="/catalog.css?v=2">
   <script>try { if (localStorage.getItem('rk:theme') === 'dark') document.documentElement.dataset.theme = 'dark' } catch {}</script>
   <script defer src="/catalog.js"></script>
+  <script defer src="/catalog-analytics.js" data-counter="116560339"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -365,7 +366,15 @@
   </main>
   <footer class="wrap">
     <span>© Роман Кислов</span>
+    <button id="statistics" type="button" aria-controls="consent" hidden>Настройки статистики</button>
     <a href="#top">Наверх <svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
   </footer>
+  <aside id="consent" aria-label="Статистика каталога" hidden>
+    <p>Разрешить Яндекс Метрике использовать cookie для подсчёта посещений каталога? Вебвизор отключён. Выбор можно изменить внизу страницы. <a href="https://yandex.ru/legal/confidential/">Политика Яндекса</a></p>
+    <div>
+      <button type="button" value="no">Отказаться</button>
+      <button type="button" value="yes">Разрешить</button>
+    </div>
+  </aside>
 </body>
 </html>
